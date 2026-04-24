@@ -1,0 +1,33 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Flap Bird",
+  "buttonPlay": "Jogar",
+  "buttonPlayAgain": "Jogar Novamente",
+  "buttonHome": "Início",
+  "buttonSettings": "Configurações",
+  "buttonRemoveAds": "Remover Anúncios",
+  "buttonLegal": "Legal",
+  "buttonContinue": "Continuar",
+  "labelScore": "Pontos",
+  "labelBestScore": "Melhor",
+  "labelLevel": "Fase {level}",
+  "@labelLevel": {
+    "placeholders": { "level": { "type": "int" } }
+  },
+  "labelTapToStart": "Toque para Começar",
+  "labelGameOver": "Fim de Jogo",
+  "labelLevelComplete": "Fase Completa!",
+  "titleSettings": "Configurações",
+  "titleRemoveAds": "Remover Anúncios",
+  "titleLegal": "Legal",
+  "settingSound": "Som",
+  "settingMusic": "Música",
+  "removeAdsDescription": "Jogue sem interrupções",
+  "removeAdsMonthly": "Mensal — R$9,90",
+  "removeAdsAnnual": "Anual — R$59,90",
+  "removeAdsTrial": "3 dias grátis",
+  "legalPrivacyPolicy": "Política de Privacidade",
+  "legalTermsOfService": "Termos de Serviço",
+  "legalOpenSource": "Licenças Open Source",
+  "selectLevel": "Selecionar Fase"
+}

@@ -8,24 +8,26 @@ environment:
   flutter: '>=3.19.0'
 
 dependencies:
-  flutter:
-    sdk: flutter
-  cupertino_icons: ^1.0.8
-  shared_preferences: ^2.3.2
-  google_mobile_ads: ^5.2.0
   auricapri_engine:
     git:
       url: https://github.com/auricapri-games/engine.git
       ref: main
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  google_mobile_ads: ^5.2.0
+  shared_preferences: ^2.3.2
 
 dev_dependencies:
+  custom_lint: ^0.6.4
   flutter_test:
     sdk: flutter
-  flutter_lints: ^6.0.0
-  custom_lint: ^0.6.4
   very_good_analysis: ^6.0.0
 
 flutter:
+  generate: true
   uses-material-design: true
   assets:
     - assets/sprites/
